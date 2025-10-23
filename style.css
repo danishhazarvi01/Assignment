@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+  color: #333;
+  margin: 40px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #1a4d80;
+  font-size: 2em;
+  margin-bottom: 0;
+}
+
+.sub-head {
+  color: #4682b4;
+  font-size: 0.9em;
+  letter-spacing: 1px;
+  margin-top: 0;
+  text-transform: uppercase;
+}
+
+a {
+  color: #1a4d80;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.section-title {
+  color: #1a4d80;
+  font-weight: bold;
+}
+
+.author {
+  text-align: right;
+  font-style: italic;
+  margin-top: 20px;
+}
